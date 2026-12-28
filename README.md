@@ -89,6 +89,11 @@ Dependencies are not pinned to the original Colab environment, so exact reproduc
 - Zhao et al. (2017), *Pyramid Scene Parsing Network*, CVPR.
 - He et al. (2016), *Deep Residual Learning for Image Recognition*, CVPR.
 
+## Technical Report
+
+[View the full technical report (PDF)](semanticka%20segmentacija%20PSPNet.pdf)
+
+
 ## Author
 
 Stefan Tankosic
